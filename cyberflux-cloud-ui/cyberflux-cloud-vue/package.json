@@ -39,7 +39,7 @@
     "vue-router": "^4.2.4",
     "vue-timeago3": "^2.3.1",
     "vue-types": "^5.1.1",
-    "vue3-icon-picker": "^0.1.1",
+    "vue3-icon-picker": "^0.3.0",
     "vuedraggable": "^4.1.0"
   },
   "devDependencies": {
